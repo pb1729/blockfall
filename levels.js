@@ -596,6 +596,37 @@ layout: `
 };}
 
 
+function linalg() {
+    return {
+width: 20,
+height: 28,
+layout: `
+#Q #W #Q #
+#Q #  #  #
+#  #  #W #
+#W #E #W #
+#WB#EN#WM#
+#WB# N#WM#
+# B# N#WM#
+#EB#QN# M#
+#EB#QN#EM#
+#EB#QN#EM#
+#EB#QN#EM#
+#  #  #  #
+#  #  #  #
+#  #  #  #
+#  #  #  #
+#  #* #  #
+#  #* #  #
+#* #* #  #
+#* #* #* #
+#* #* #* #
+#* #* #* #
+##########
+`
+};}
+
+
 
 
 

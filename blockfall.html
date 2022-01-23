@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Blockfall</title>
+    <style>
+        body {
+            color: #E0E0C0;
+            font-family: monospace;
+            font-size: large;
+        }
+        a {
+            color: #C0F080;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        h4 {
+            color: #F0A080;
+        }
+        th, td {
+            padding: 10px;
+            vertical-align:top;
+        }
+    </style>
+</head>
+<body bgColor=#101010>
+    <div align="center">
+        <h1>Blockfall</h1>
+        <table>
+            <tr>
+                <td>
+                    <canvas id="canvas" width="960" height="840"></canvas>
+                </td>
+                <td>
+                    
+                    <h3>Current:</h3>
+                    <h4 id="current-level-name">tutorial1</h4>
+                    <h3>Levels:</h3>
+                    <p>
+                        <a href="javascript:main(holes);">holes</a> <br/>
+                        <a href="javascript:main(extra_bump);">extra_bump</a> <br/>
+                        <a href="javascript:main(tallfall);">tallfall</a> <br/>
+                        <a href="javascript:main(bridge);">bridge</a> <br/>
+                        <a href="javascript:main(tower);">tower</a> <br/>
+                        <a href="javascript:main(balance);">balance</a> <br/>
+                        <a href="javascript:main(overhang);">overhang</a> <br/>
+                        <a href="javascript:main(blocked_letters);">blocked_letters</a> <br/>
+                        <a href="javascript:main(even_odd);">even_odd</a> <br/>
+                        <a href="javascript:main(snowfall);">snowfall</a> <br/>
+                        <a href="javascript:main(islands);">islands</a> <br/>
+                        <a href="javascript:main(shelf);">shelf</a> <br/>
+                        <a href="javascript:main(giant_steps);">giant_steps</a> <br/>
+                        <a href="javascript:main(interlock);">interlock</a> <br/>
+                        <a href="javascript:main(side_effects);">side_effects</a> <br/>
+                        <a href="javascript:main(asymmetry);">asymmetry</a> <br/>
+                        <a href="javascript:main(evil_pyramid);">evil_pyramid</a> <br/>
+                        <a href="javascript:main(small_ls);">small_ls</a> <br/>
+                        <a href="javascript:main(sigma_stack);">sigma_stack</a> <br/>
+                        <a href="javascript:main(buckets);">buckets</a> <br/>
+                    </p>
+                </td>
+                <td>
+                    <h3>Tutorial Levels:</h3>
+                    <p>
+                        <a href="javascript:main(tutorial1);">tutorial1</a> - Press Q <br/>
+                        <a href="javascript:main(tutorial2);">tutorial2</a> - WWQ <br/>
+                        <a href="javascript:main(tutorial3);">tutorial3</a> - Disconnected<br/>
+                        <a href="javascript:main(tutorial4);">tutorial4</a> - Missing Floor<br/>
+                        <a href="javascript:main(tutorial5);">tutorial5</a> - S Blocks Z<br/>
+                    </p>
+                    <h3>Meme / Zen Levels:</h3>
+                    <p>
+                        <a href="javascript:main(remainders);">remainders</a> <br/>
+                        <a href="javascript:main(maze);">maze</a> <br/>
+                        <a href="javascript:main(counting);">counting</a> <br/>
+                    </p>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <script type="text/javascript" src="levels.js"></script>
+    <script type="text/javascript" src="game.js"></script>
+</body>
+</html>

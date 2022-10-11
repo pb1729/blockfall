@@ -627,6 +627,33 @@ layout: `
 };}
 
 
+function invinciblock() {
+    return {
+width: 20,
+height: 28,
+layout: `
+ QWERTREWQ
+ AA GGG AA
+
+ MM     MM 
+  MM   MM    #####
+   MM MM     # M #
+   M   M     #   #
+ MMM   MMM   #* *#
+ M MMMMM M   #####
+ M       M 
+#M       M#
+#M       M#
+#M       M#
+#M MMMMM M#
+#MMM   MMM#
+#  M   M  #
+#  MM MM  #
+#         #
+#         #
+###########
+`
+};}
 
 
 

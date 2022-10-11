@@ -23,6 +23,12 @@
             padding: 10px;
             vertical-align:top;
         }
+        p {
+            width: 50%;
+        }
+        hr {
+            width: 65%;
+        }
     </style>
 </head>
 <body bgColor=#101010>
@@ -60,6 +66,7 @@
                         <a href="javascript:main(small_ls);">small_ls</a> <br/>
                         <a href="javascript:main(sigma_stack);">sigma_stack</a> <br/>
                         <a href="javascript:main(buckets);">buckets</a> <br/>
+                        <a href="javascript:main(invinciblock);">invinciblock</a> <br/>
                     </p>
                 </td>
                 <td>
@@ -80,6 +87,11 @@
                 </td>
             </tr>
         </table>
+        <hr />
+        <p align="left">
+            Press keys on your keyboard to produce blocks. Blocks fall if there's nothing to hold them up. A full row of blocks lying between two walls disappears, just like in Tetris. The objective is to clear away all the blocks. You can select which level to play by clicking the links on the right side of the screen, and you can reset a level by pressing <b>0</b>. Note that rows are only cleared once all of the blocks stop falling, and that multiple rows can be cleared at once.
+        </p>
+        <hr />
     </div>
     <script type="text/javascript" src="levels.js"></script>
     <script type="text/javascript" src="game.js"></script>

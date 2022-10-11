@@ -334,7 +334,7 @@ function checkVictory(level) {
         ctx.fillText("Level Cleared!", 350, 300);
     }
     
-    setTimeout(drawVictoryScreen, 800);
+    setTimeout(drawVictoryScreen, 600);
     
     return true;
 }
@@ -390,9 +390,13 @@ function handleKeypress(event) {
                     level.colorCounter = (level.colorCounter + 1) % 41;
                 }
             }
+            updateConnections(level);
+            animateUpdate(level);
+        } else if (event.code === "Digit0") {
+            main(g.levelfn); // reset the current level
+        } else {
+            level.keySemaphore--;
         }
-        updateConnections(level);
-        animateUpdate(level);
     } else {
         level.keySemaphore--;
     }
@@ -404,9 +408,12 @@ function main(levelfn) {
     let level = levelfn();
     levelToWorld(level);
     g.level = level;
+    g.levelfn = levelfn;
     drawWorld(level);
 }
 
+
 main(tutorial1);
+
 
 

@@ -525,24 +525,21 @@ function giant_steps() {
 width:  20,
 height: 28,
 layout: `
-#  WWEERRTTYY#
-# AASSDDFFGG #
-#ZZ XX CC BBN#
-# Z X  C  BVV#
-#           V#
-#            #
-#            #
-#*           #
-####         #
-####         #
-####         #
-#######      #
-#######      #
-#######      #
-##########   #
-##########   #
-##########   #
-##############
+#  WWEERR #
+#   SSDDFF#
+#ZZ XX CCB#
+# Z X  CVB#
+#         #
+#         #
+#         #
+#*        #
+####      #
+####      #
+####      #
+#######   #
+#######   #
+#######   #
+###########
 `,
 };}
 
@@ -652,6 +649,24 @@ layout: `
 #         #
 #         #
 ###########
+`
+};}
+
+function percolate() {
+    return {
+width: 20,
+height: 28,
+layout: `
+       E
+    * # #       R
+### *##WE####### 
+#QQQ*WWWEEEEERRRR#
+# Q####WE####### #
+## AAASSS#XFFF#X #
+ ####ASD#### F####
+ # X#   DDD##  #
+ ## #   DDDGG ##
+    ###########
 `
 };}
 

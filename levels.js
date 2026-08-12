@@ -638,9 +638,9 @@ layout: `
    M   M     #   #
  MMM   MMM   #* *#
  M MMMMM M   #####
- M       M 
-#M       M#
-#M       M#
+ M       M
+ M       M
+ M       M
 #M       M#
 #M MMMMM M#
 #MMM   MMM#
